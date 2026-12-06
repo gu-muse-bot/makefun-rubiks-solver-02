@@ -375,8 +375,8 @@ function solveTwoPhase(cube, nodeCap, limit) {
 // run against the standing best length with small budgets, so a view
 // only costs real time while it can still win.
 // ------------------------------------------------------------------
-const BUDGET_FIRST = 3000000;
-const BUDGET_VIEW = 550000;
+const BUDGET_FIRST = 1500000;
+const BUDGET_VIEW = 250000;
 function solveCube(cube) {
   let best = solveTwoPhase(cube, BUDGET_FIRST, 99);
   if (!best) return null;
